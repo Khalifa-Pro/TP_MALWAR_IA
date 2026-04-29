@@ -1,0 +1,5 @@
+Résultats:
+{'Decision Tree': 0.9874495252646514, 'SVM': 0.9126195932918622, 'Random Forest': 0.9915966386554622}
+
+Best Params:
+{'max_depth': 20, 'min_samples_split': 2, 'n_estimators': 100}
